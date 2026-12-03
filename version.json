@@ -1,7 +1,7 @@
 {
   "latestVersionCode": 14,
   "latestVersionName": "1.1.4",
-  "downloadUrl": "https://github.com/Medo-66m/My-app-update-manhwa/releases/download/v1.1.4/app-debug.apk",
-  "sha256": "d913c5c44d9c1038d5244b0e96af440098bead2cacdaf31168eb6adefa6e2728",
+  "downloadUrl": "https://github.com/Medo-66m/My-app-update-manhwa/releases/download/v1.1.4/app-release.apk",
+  "sha256": "c2fbaac6dbf39a8713f899b5e994e084c0565366f80ae2216403145dcdd8e898",
   "releaseNotes": "تحديث 1.1.4: القارئ أسرع وأخف، صورة داخل صورة للقراءة، ترجمة الفصول، فلاتر الأنواع والتصنيفات، إشعارات الفصول الجديدة، وتحسينات في المكتبة والبروفايل."
 }
