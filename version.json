@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 15,
-  "latestVersionName": "1.1.5",
-  "downloadUrl": "https://github.com/Medo-66m/My-app-update-manhwa/releases/download/v1.1.5/app-release-1.1.5-r1.apk",
-  "sha256": "b47326692edfdb03a3a97f857576f5c9363242efa8bad4008608bd597cf02398",
-  "releaseNotes": "تحديث 1.1.5: تعليقات فيها سبويلر، تعليقات الفصل والمانهوا منفصلة، صورة البروفايل رجعت بإطارها وحلقة المستوى، عدّاد الفصول بقى دقيق، وترتيب المتصدرين بالعربي اتظبط."
+  "latestVersionCode": 16,
+  "latestVersionName": "1.1.6",
+  "downloadUrl": "https://github.com/Medo-66m/My-app-update-manhwa/releases/download/v1.1.6/app-release-1.1.6.apk",
+  "sha256": "64e8f4d3ae98c84ece269664794db5272ae7e9a71a69d8082dbda037a52936a4",
+  "releaseNotes": "تحديث 1.1.6: مكان التمرير بقى محفوظ في كل الشاشات، البروفايل بيفتح أسرع، التطبيق بيكمل تنقل بين السيرفرات لو واحد وقع بدل ما يقفل، والمتصدرين بيكمل تحميل باقي الصفحات."
 }
