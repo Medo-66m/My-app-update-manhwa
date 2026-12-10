@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-10T22:53:09+02:00",
+  "count": 20,
+  "readable_count": 15,
+  "not_readable_count": 5,
+  "sources": [
+    {
+      "id": "novelbin",
+      "name": "novelbin",
+      "hosts": [
+        "readnovelfull.com",
+        "novelfull.com",
+        "novelbuddy.me"
+      ],
+      "language": "en",
+      "template": "NOVELBIN",
+      "family": "novelfull",
+      "search_pattern": "/search?keyword={q}",
+      "chapter_text_readable": true,
+      "note": "Built-in parser"
+    },
+    {
+      "id": "madara",
+      "name": "Madara family",
+      "hosts": [
+        "foxaholic.com",
+        "sonicmtl.com",
+        "tunovelaligera.com"
+      ],
+      "language": [
+        "en",
+        "es"
+      ],
+      "template": "CONFIG",
+      "family": "madara",
+      "search_pattern": "/?s={q}&post_type=wp-manga",
+      "chapter_text_readable": true,
+      "note": ""
+    },
+    {
+      "id": "novelfull",
+      "name": "NovelFull family",
+      "hosts": [
+        "readnovelfull.com",
+        "novelfull.com",
+        "novelbuddy.me",
+        "novelbuddy.com"
+      ],
+      "language": "en",
+      "template": "CONFIG",
+      "family": "novelfull",
+      "search_pattern": "/search?keyword={q}",
+      "chapter_text_readable": true,
+      "note": ""
+    },
+    {
+      "id": "znovel",
+      "name": "Sakura Novel",
+      "hosts": [
+        "sakuranovel.id"
+      ],
+      "language": "id",
+      "template": "CONFIG",
+      "family": "znovel",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": false,
+      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "starless",
+      "name": "Starless (Kol Novel)",
+      "hosts": [
+        "kolnovel.com"
+      ],
+      "language": "ar",
+      "template": "CONFIG",
+      "family": "starless",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": true,
+      "note": "search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "themesia",
+      "name": "Themesia",
+      "hosts": [],
+      "language": [
+        "en"
+      ],
+      "template": "CONFIG",
+      "family": "themesia",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": true,
+      "note": "search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "riwaq",
+      "name": "Riwayat Live",
+      "hosts": [
+        "riwayatlive.com"
+      ],
+      "language": "ar",
+      "template": "CONFIG",
+      "family": "riwaq",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": true,
+      "note": "search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "asagiri",
+      "name": "Asagiri",
+      "hosts": [
+        "asagiri.vip"
+      ],
+      "language": "id",
+      "template": "CONFIG",
+      "family": "nextjs",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": true,
+      "note": "search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "novelconstellation",
+      "name": "Novel Constellation",
+      "hosts": [
+        "novel-constellation.com"
+      ],
+      "language": "en",
+      "template": "CONFIG",
+      "family": "nextjs",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": false,
+      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "riwayatarab",
+      "name": "Riwayat Arab",
+      "hosts": [
+        "riwayatarab.com"
+      ],
+      "language": "ar",
+      "template": "CONFIG",
+      "family": "nextjs",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": true,
+      "note": "search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "sunovels",
+      "name": "Sunovels",
+      "hosts": [
+        "sunovels.com",
+        "sunovels.co"
+      ],
+      "language": "ar",
+      "template": "CONFIG",
+      "family": "nextjs",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": false,
+      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "saitoutl",
+      "name": "Saitou TL",
+      "hosts": [
+        "saitoutl.com"
+      ],
+      "language": "es",
+      "template": "CONFIG",
+      "family": "nextjs",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": true,
+      "note": "search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "cenele",
+      "name": "Cenele",
+      "hosts": [
+        "cenele.com"
+      ],
+      "language": "en",
+      "template": "CONFIG",
+      "family": "custom",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": true,
+      "note": "search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "royalroad",
+      "name": "Royal Road",
+      "hosts": [
+        "royalroad.com"
+      ],
+      "language": "en",
+      "template": "CONFIG",
+      "family": "custom",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": false,
+      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "scribblehub",
+      "name": "Scribble Hub",
+      "hosts": [
+        "scribblehub.com"
+      ],
+      "language": "en",
+      "template": "CONFIG",
+      "family": "custom",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": true,
+      "note": "search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "freewebnovel",
+      "name": "FreeWebNovel",
+      "hosts": [
+        "freewebnovel.com"
+      ],
+      "language": "en",
+      "template": "CONFIG",
+      "family": "custom",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": true,
+      "note": "search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "novelcool",
+      "name": "NovelCool",
+      "hosts": [
+        "novelcool.com",
+        "es.novelcool.com"
+      ],
+      "language": [
+        "en",
+        "es"
+      ],
+      "template": "CONFIG",
+      "family": "custom",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": false,
+      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "novelhall",
+      "name": "NovelHall",
+      "hosts": [
+        "novelhall.com"
+      ],
+      "language": "en",
+      "template": "CONFIG",
+      "family": "custom",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": true,
+      "note": "search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "novelhi",
+      "name": "NovelHi",
+      "hosts": [
+        "novelhi.com"
+      ],
+      "language": "en",
+      "template": "CONFIG",
+      "family": "custom",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": true,
+      "note": "search pattern not set in the app, it falls back to /?s={q}"
+    },
+    {
+      "id": "novelfire",
+      "name": "novelfire",
+      "hosts": [],
+      "language": "en",
+      "template": "NOVELFIRE",
+      "family": "novelfire",
+      "search_pattern": "/?s={q}",
+      "chapter_text_readable": true,
+      "note": "Built-in parser, matched by page structure on any host"
+    }
+  ]
+}
