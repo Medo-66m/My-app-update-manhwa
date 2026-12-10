@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "generated_at": "2026-12-10T22:53:09+02:00",
+  "version": 2,
+  "generated_at": "2026-12-10T23:26:36+02:00",
   "count": 20,
   "readable_count": 15,
   "not_readable_count": 5,
@@ -18,7 +18,8 @@
       "family": "novelfull",
       "search_pattern": "/search?keyword={q}",
       "chapter_text_readable": true,
-      "note": "Built-in parser"
+      "note": "Built-in parser",
+      "url": "https://readnovelfull.com"
     },
     {
       "id": "madara",
@@ -36,7 +37,8 @@
       "family": "madara",
       "search_pattern": "/?s={q}&post_type=wp-manga",
       "chapter_text_readable": true,
-      "note": ""
+      "note": "",
+      "url": "https://foxaholic.com"
     },
     {
       "id": "novelfull",
@@ -52,7 +54,8 @@
       "family": "novelfull",
       "search_pattern": "/search?keyword={q}",
       "chapter_text_readable": true,
-      "note": ""
+      "note": "",
+      "url": "https://readnovelfull.com"
     },
     {
       "id": "znovel",
@@ -65,7 +68,8 @@
       "family": "znovel",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": false,
-      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}"
+      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://sakuranovel.id"
     },
     {
       "id": "starless",
@@ -78,7 +82,8 @@
       "family": "starless",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": true,
-      "note": "search pattern not set in the app, it falls back to /?s={q}"
+      "note": "search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://kolnovel.com"
     },
     {
       "id": "themesia",
@@ -91,7 +96,8 @@
       "family": "themesia",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": true,
-      "note": "search pattern not set in the app, it falls back to /?s={q}"
+      "note": "search pattern not set in the app, it falls back to /?s={q}",
+      "url": ""
     },
     {
       "id": "riwaq",
@@ -104,7 +110,8 @@
       "family": "riwaq",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": true,
-      "note": "search pattern not set in the app, it falls back to /?s={q}"
+      "note": "search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://riwayatlive.com"
     },
     {
       "id": "asagiri",
@@ -117,7 +124,8 @@
       "family": "nextjs",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": true,
-      "note": "search pattern not set in the app, it falls back to /?s={q}"
+      "note": "search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://asagiri.vip"
     },
     {
       "id": "novelconstellation",
@@ -130,7 +138,8 @@
       "family": "nextjs",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": false,
-      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}"
+      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://novel-constellation.com"
     },
     {
       "id": "riwayatarab",
@@ -143,7 +152,8 @@
       "family": "nextjs",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": true,
-      "note": "search pattern not set in the app, it falls back to /?s={q}"
+      "note": "search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://riwayatarab.com"
     },
     {
       "id": "sunovels",
@@ -157,7 +167,8 @@
       "family": "nextjs",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": false,
-      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}"
+      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://sunovels.com"
     },
     {
       "id": "saitoutl",
@@ -170,7 +181,8 @@
       "family": "nextjs",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": true,
-      "note": "search pattern not set in the app, it falls back to /?s={q}"
+      "note": "search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://saitoutl.com"
     },
     {
       "id": "cenele",
@@ -183,7 +195,8 @@
       "family": "custom",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": true,
-      "note": "search pattern not set in the app, it falls back to /?s={q}"
+      "note": "search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://cenele.com"
     },
     {
       "id": "royalroad",
@@ -196,7 +209,8 @@
       "family": "custom",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": false,
-      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}"
+      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://royalroad.com"
     },
     {
       "id": "scribblehub",
@@ -209,7 +223,8 @@
       "family": "custom",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": true,
-      "note": "search pattern not set in the app, it falls back to /?s={q}"
+      "note": "search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://scribblehub.com"
     },
     {
       "id": "freewebnovel",
@@ -222,7 +237,8 @@
       "family": "custom",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": true,
-      "note": "search pattern not set in the app, it falls back to /?s={q}"
+      "note": "search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://freewebnovel.com"
     },
     {
       "id": "novelcool",
@@ -239,7 +255,8 @@
       "family": "custom",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": false,
-      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}"
+      "note": "Chapter text is produced by the site's JavaScript and is not readable from plain HTML search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://novelcool.com"
     },
     {
       "id": "novelhall",
@@ -252,7 +269,8 @@
       "family": "custom",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": true,
-      "note": "search pattern not set in the app, it falls back to /?s={q}"
+      "note": "search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://novelhall.com"
     },
     {
       "id": "novelhi",
@@ -265,7 +283,8 @@
       "family": "custom",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": true,
-      "note": "search pattern not set in the app, it falls back to /?s={q}"
+      "note": "search pattern not set in the app, it falls back to /?s={q}",
+      "url": "https://novelhi.com"
     },
     {
       "id": "novelfire",
@@ -276,7 +295,8 @@
       "family": "novelfire",
       "search_pattern": "/?s={q}",
       "chapter_text_readable": true,
-      "note": "Built-in parser, matched by page structure on any host"
+      "note": "Built-in parser, matched by page structure on any host",
+      "url": ""
     }
   ]
 }
