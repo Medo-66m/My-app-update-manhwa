@@ -1,8 +1,8 @@
 {
-  "version": 2,
-  "generated_at": "2026-12-10T23:26:36+02:00",
-  "count": 20,
-  "readable_count": 15,
+  "version": 3,
+  "generated_at": "2026-12-11T00:17:00+02:00",
+  "count": 18,
+  "readable_count": 13,
   "not_readable_count": 5,
   "sources": [
     {
@@ -84,20 +84,6 @@
       "chapter_text_readable": true,
       "note": "search pattern not set in the app, it falls back to /?s={q}",
       "url": "https://kolnovel.com"
-    },
-    {
-      "id": "themesia",
-      "name": "Themesia",
-      "hosts": [],
-      "language": [
-        "en"
-      ],
-      "template": "CONFIG",
-      "family": "themesia",
-      "search_pattern": "/?s={q}",
-      "chapter_text_readable": true,
-      "note": "search pattern not set in the app, it falls back to /?s={q}",
-      "url": ""
     },
     {
       "id": "riwaq",
@@ -285,18 +271,7 @@
       "chapter_text_readable": true,
       "note": "search pattern not set in the app, it falls back to /?s={q}",
       "url": "https://novelhi.com"
-    },
-    {
-      "id": "novelfire",
-      "name": "novelfire",
-      "hosts": [],
-      "language": "en",
-      "template": "NOVELFIRE",
-      "family": "novelfire",
-      "search_pattern": "/?s={q}",
-      "chapter_text_readable": true,
-      "note": "Built-in parser, matched by page structure on any host",
-      "url": ""
     }
-  ]
+  ],
+  "note": "Only sources that can be added by URL are listed. Themesia and NovelFire are built-in parsers that match by page structure on any host, so they have no URL to import."
 }
