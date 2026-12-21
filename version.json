@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 15,
-  "latestVersionName": "1.1.5",
-  "downloadUrl": "https://github.com/Medo-66m/My-app-update-manhwa/releases/download/v1.1.5/app-release-1.1.5-r1.apk",
-  "sha256": "b47326692edfdb03a3a97f857576f5c9363242efa8bad4008608bd597cf02398",
-  "releaseNotes": "تحديث 1.1.5: تعليقات فيها سبويلر، تعليقات الفصل والمانهوا منفصلة، صورة البروفايل رجعت بإطارها وحلقة المستوى، عدّاد الفصول بقى دقيق، وترتيب المتصدرين بالعربي اتظبط."
+  "latestVersionCode": 16,
+  "latestVersionName": "1.1.6",
+  "downloadUrl": "https://github.com/Medo-66m/My-app-update-manhwa/releases/download/release-1.1.6/REGRESSOR-1.1.6.apk",
+  "sha256": "b5cab7df9a2638c7a9663d7d63791a54996bc83c81bfa430fe1e93261fee03d7",
+  "releaseNotes": "تحديث 1.1.6: إشعار الفصل بقى بغلاف وزر «اقرأ الفصل»، والرجوع للتطبيق بيرجعك لنفس المكان، واختيار مدى من الفصول بضغطة مطولة، وتحميل مترجم، وجرس تنبيه للروايات، وإصلاحات في عدّاد الفصول والبروفايل."
 }
